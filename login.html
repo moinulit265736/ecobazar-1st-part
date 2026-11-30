@@ -1,0 +1,478 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>EcoBazar</title>
+    <link rel="shortcut icon" href="./image/FV ICON.png" type="image/x-icon">
+      <link rel="stylesheet" href="./css/Vegetables.css">
+    <link rel="stylesheet" href="./css/login.css">
+    <link rel="stylesheet" href="./css/signup.css">
+    <link rel="stylesheet" href="./css/all.min.css">
+    <link rel="stylesheet" href="./css/bootstrap.min.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+    <link rel="stylesheet" href="./css/style.css">
+    <link rel="stylesheet" href="./css/responsive.css">
+</head>
+
+<body>
+
+
+    <!-- TOP HEADER -->
+    <header>
+        <div class="top-header">
+            <div class="container">
+                <div class="row">
+                    <div class="top-header-content">
+
+                        <div class="store-location">
+                            <i class="fa-solid fa-location-dot"></i>
+                            <span>Store Location: Lincoln- 344, Illinois, Chicago, USA</span>
+                        </div>
+
+                        <div class="top-right">
+                            <select name="language" id="language">
+                                <option value="en">Eng</option>
+                                <option value="bn">Bang</option>
+
+                            </select>
+                            <select name="currency" id="currency">
+                                <option value="USD">USD</option>
+                                <option value="TK">TK</option>
+
+                            </select>
+
+                            <div class="auth-links">
+                                <a href="./login.html">Login</a>
+                                <span>/</span>
+                                <a href="signup.html">Sign Up</a>
+                            </div>
+
+                        </div>
+
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- MIDDLE HEADER -->
+        <section class="middle-header">
+            <div class="container">
+                <div class="row">
+                    <div class="middle-header-content">
+
+                        <!-- Logo -->
+                        <div class="logo">
+                            <a href="index.html">
+                                <img src="./image/logo.png" alt="Ecobazar">
+                            </a>
+                        </div>
+
+                        <!-- Search -->
+                        <div class="search-box">
+                            <i class="fa-solid fa-magnifying-glass"></i>
+                            <input type="search" id="productSearch" placeholder="Search products..."
+                                aria-label="Search products">
+                            <button type="button" id="productSearchBtn">Search</button>
+                        </div>
+
+                        <!-- Cart -->
+                        <div class="header-icons">
+
+                            <a href="#" class="wishlist-icon">
+                                <i class="fa-regular fa-heart"></i>
+                            </a>
+
+
+
+                            <!-- CART START -->
+                            <div class="cart-wrapper">
+
+                                <div class="cart-trigger" id="cartTrigger">
+
+                                    <div class="cart-icon">
+                                        <svg width="34" height="34" viewBox="0 0 34 34" fill="none"
+                                            xmlns="http://www.w3.org/2000/svg">
+                                            <path
+                                                d="M11.3333 14.1667H7.08333L4.25 29.75H29.75L26.9167 14.1667H22.6667M11.3333 14.1667V9.91667C11.3333 6.78705 13.8704 4.25 17 4.25C20.1296 4.25 22.6667 6.78705 22.6667 9.91667V14.1667M11.3333 14.1667H22.6667M11.3333 14.1667V18.4167M22.6667 14.1667V18.4167"
+                                                stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"
+                                                stroke="#1A1A1A" />
+                                        </svg>
+
+                                        <span class="cart-count">0</span>
+                                    </div>
+
+                                    <div class="cart-info">
+                                        <p>Shopping Cart</p>
+                                        <a href="#">$0.00</a>
+                                    </div>
+
+                                </div>
+
+                            </div>
+                            <!-- CART END -->
+
+
+                            <!-- CART OVERLAY -->
+                            <div class="cart-overlay" id="cartOverlay"></div>
+
+
+                            <!-- CART SIDEBAR -->
+                            <div class="cart-sidebar" id="cartSidebar">
+
+                                <div class="cart-header">
+                                    <h3>Shopping Cart <span>(0)</span></h3>
+
+                                    <button type="button" id="closeCart">
+                                        <i class="fa-solid fa-xmark"></i>
+                                    </button>
+                                </div>
+
+                                <div class="cart-body">
+
+                                    <div class="empty-cart">
+                                        <i class="fa-solid fa-bag-shopping"></i>
+                                        <h4>Your cart is empty</h4>
+                                        <p>Looks like you haven't added anything yet.</p>
+                                    </div>
+
+                                </div>
+
+                                <div class="cart-footer">
+
+                                    <div class="cart-subtotal">
+                                        <span>Subtotal:</span>
+                                        <strong>$0.00</strong>
+                                    </div>
+
+                                    <button class="checkout-btn">Checkout</button>
+
+                                    <button class="continue-shopping" id="continueShopping">
+                                        Continue Shopping
+                                    </button>
+
+                                </div>
+
+                            </div>
+
+                        </div>
+
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- NAVBAR -->
+        <nav class="main-navbar">
+            <div class="container">
+
+                <div class="row">
+                    <div class="navbar-content">
+
+                        <!-- ALL CATEGORIES -->
+                        <div class="all-categories">
+
+                            <a href="javascript:void(0)" class="category-btn" id="categoryBtn">
+                                <i class="fa-solid fa-bars"></i>
+                                All Categories
+                                <i class="fa-solid fa-chevron-down"></i>
+                            </a>
+
+                            <ul class="category-dropdown" id="categoryDropdown">
+                                <li><a href="./Vegetables.html">Fresh Vegetables</a></li>
+                                <li><a href="#">Fresh Fruits</a></li>
+                                <li><a href="#">Cooking Oil</a></li>
+                                <li><a href="#">Meat & Fish</a></li>
+                                <li><a href="#">Milk & Dairy</a></li>
+                                <li><a href="#">Snacks & Sweets</a></li>
+                                <li><a href="#">Beverages</a></li>
+                                <li><a href="#">Bakery & Biscuits</a></li>
+                            </ul>
+
+                        </div>
+
+                        <!-- MAIN MENU -->
+                        <ul class="nav-list">
+
+                            <li>
+                                <a href="./index.html" class="active">Home</a>
+                            </li>
+
+                            <li>
+                                <a href="#">Shop</a>
+                            </li>
+
+                            <li>
+                                <a href="#">Pages</a>
+                            </li>
+
+                            <li>
+                                <a href="#">Blog</a>
+                            </li>
+
+                            <li>
+                                <a href="#">About Us</a>
+                            </li>
+
+                            <li>
+                                <a href="#">Contact Us</a>
+                            </li>
+
+                        </ul>
+                        <!-- MOBILE NUMBER -->
+                        <div class="nav-phone">
+
+                            <i class="fa-solid fa-phone-volume"></i>
+
+                            <a href="tel:+12195550114">
+                                (219) 555-0114
+                            </a>
+
+                        </div>
+
+
+                    </div>
+
+
+                </div>
+
+            </div>
+        </nav>
+
+
+    </header>
+
+
+<main>
+    <section class="login-section">
+
+        <div class="login-box">
+
+            <h2>Sign In</h2>
+
+            <form action="#" method="post">
+
+                <!-- EMAIL -->
+                <div class="input-group">
+                    <input type="email" name="email" placeholder="Email" required>
+                </div>
+
+                <!-- PASSWORD -->
+                <div class="input-group password-group">
+                    <input type="password" name="password" id="password"
+                        placeholder="Password" required>
+
+                    <i class="fa-regular fa-eye" id="togglePassword"></i>
+                </div>
+
+                <!-- REMEMBER & FORGOT -->
+                <div class="login-options">
+
+                    <label>
+                        <input type="checkbox" name="remember">
+                        Remember me
+                    </label>
+
+                    <a href="forgot-password.html">Forgot Password?</a>
+
+                </div>
+
+                <!-- LOGIN BUTTON -->
+                <button type="submit" class="login-btn">
+                    Login
+                </button>
+
+                <!-- REGISTER -->
+                <p class="register-text">
+                    Don't have an account?
+                    <a href="signup.html">Register</a>
+                </p>
+
+            </form>
+
+        </div>
+
+    </section>
+</main>
+
+
+    
+
+
+        <!-- Newsletter Section -->
+        <section class="newsletter">
+            <div class="container">
+
+                <div class="logo">
+                    <a href="index.html">
+                        <img src="./image/logo.png" alt="Ecobazar">
+                    </a>
+                </div>
+
+                <div class="news-text">
+                    <h3>Subscribe our Newsletter</h3>
+                    <p>Pellentesque eu nibh eget mauris congue mattis mattis.</p>
+                </div>
+
+                <form class="subscribe">
+                    <input type="email" placeholder="Your email address" required>
+                    <button type="submit">Subscribe</button>
+                </form>
+
+            </div>
+        </section>
+
+
+
+ 
+
+
+
+
+    </main>
+
+
+
+
+    <!--=================================== 
+        FOOTER PRODUCTS  SECTION START 
+     ==================================== -->
+
+
+    <!--=================================== 
+        FOOTER PRODUCTS  SECTION START 
+     ==================================== -->
+
+
+
+    <footer class="shopery-footer">
+
+        <div class="footer-main">
+
+            <div class="footer-container">
+
+                <!-- About -->
+                <div class="footer-col about-col">
+                    <h4>About Shopery</h4>
+                    <p>
+                        Morbi cursus porttitor enim lobortis molestie.
+                        Duis gravida turpis dui, eget bibendum magna
+                        congue nec.
+                    </p>
+
+                    <div class="contact-info">
+                        <a href="tel:2195550114">(219) 555-0114</a>
+                        <span>or</span>
+                        <a href="mailto:Proxy@gmail.com">Proxy@gmail.com</a>
+                    </div>
+                </div>
+
+                <!-- My Account -->
+                <div class="footer-col">
+                    <h4>My Account</h4>
+                    <ul>
+                        <li><a href="#">My Account</a></li>
+                        <li><a href="#">Order History</a></li>
+                        <li><a href="#">Shopping Cart</a></li>
+                        <li><a href="#">Wishlist</a></li>
+                        <li><a href="#">Settings</a></li>
+                    </ul>
+                </div>
+
+                <!-- Helps -->
+                <div class="footer-col">
+                    <h4>Helps</h4>
+                    <ul>
+                        <li><a href="#">Contact</a></li>
+                        <li><a href="#">Faqs</a></li>
+                        <li><a href="#">Terms & Condition</a></li>
+                        <li><a href="#">Privacy Policy</a></li>
+                    </ul>
+                </div>
+
+                <!-- Proxy -->
+                <div class="footer-col">
+                    <h4>Proxy</h4>
+                    <ul>
+                        <li><a href="#">About</a></li>
+                        <li><a href="#">Shop</a></li>
+                        <li><a href="#">Product</a></li>
+                        <li><a href="#">Products Details</a></li>
+                        <li><a href="#">Track Order</a></li>
+                    </ul>
+                </div>
+
+                <!-- Instagram -->
+                <div class="footer-col instagram-col">
+                    <h4>Instagram</h4>
+
+                    <div class="instagram-grid">
+                        <a href="#"><img src="./image/F01.png" alt="Instagram"></a>
+                        <a href="#"><img src="./image/F02.png" alt="Instagram"></a>
+                        <a href="#"><img src="./image/F03.png" alt="Instagram"></a>
+                        <a href="#"><img src="./image/F04.png" alt="Instagram"></a>
+                        <a href="#"><img src="./image/F05.png" alt="Instagram"></a>
+                        <a href="#"><img src="./image/F05.png" alt="Instagram"></a>
+                        <a href="#"><img src="./image/F06.png" alt="Instagram"></a>
+                        <a href="#"><img src="./image/F07.png" alt="Instagram"></a>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+
+        <!-- Bottom Footer -->
+        <div class="footer-bottom">
+
+            <div class="bottom-container">
+
+                <div class="social-links">
+                    <a href="#" class="facebook"><img src="./image/Social Media.png" alt=""></a>
+                    <a href="#" class="facebook"><img src="./image/Social Media (1).png" alt=""></a>
+                    <a href="#" class="facebook"><img src="./image/Social Media (2).png" alt=""></a>
+                    <a href="#" class="facebook"><img src="./image/Social Media (3).png" alt=""></a>
+                </div>
+
+                <p>Shopery eCommerce © 2021. All Rights Reserved</p>
+
+                <div class="payment-methods">
+                    <a href="#"><img src="./image/Method=ApplePay.png" alt=""></a>
+                    <a href="#"><img src="./image/Method=Visa.png" alt=""></a>
+                    <a href="#"><img src="./image/Method=Discover.png" alt=""></a>
+                    <a href="#"><img src="./image/Method=Mastercard.png" alt=""></a>
+                    <a href="#"><img src="./image/Cart.png" alt=""></a>
+                </div>
+
+            </div>
+
+        </div>
+
+    </footer>
+
+
+
+    <!--=================================== 
+        FOOTER PRODUCTS  SECTION END 
+     ==================================== -->
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<script src="login.js"></script>
+    <script src="./js/bootstrap.bundle.min.js"></script>
+    <script src="./js/app.js"></script>
+</body>
+
+</html>
